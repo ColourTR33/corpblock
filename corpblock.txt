@@ -1,0 +1,94 @@
+# ===============================
+# Staff Surveillance & Corporate Monitoring Blocklist
+# Compatible with AdGuard / Pi-Hole
+# Mark's Network — 2025 Edition
+# ===============================
+
+# --- Teramind (employee surveillance) ---
+||teramind.co^
+||teramind.com^
+||app.teramind.co^
+||api.teramind.co^
+
+# --- ActivTrak (employee monitoring) ---
+||activtrak.com^
+||app.activtrak.com^
+||track.activtrak.com^
+||data.activtrak.com^
+
+# --- Hubstaff (activity tracking & screenshots) ---
+||hubstaff.com^
+||api.hubstaff.com^
+||tracking.hubstaff.com^
+
+# --- Time Doctor (keystrokes, screenshots, productivity) ---
+||timedoctor.com^
+||app.timedoctor.com^
+||webapi.timedoctor.com^
+
+# --- Veriato / SpectorSoft (full employee surveillance) ---
+||veriato.com^
+||analytics.veriato.com^
+||spectorsoft.com^
+
+# --- Workpuls / Insightful ---
+||workpuls.com^
+||insightful.io^
+||app.insightful.io^
+
+# --- Controlio / EfficientLab ---
+||controlio.net^
+||controlioapp.com^
+||efficientlab.com^
+
+# --- InterGuard (keystrokes & DLP) ---
+||interguardsoftware.com^
+||interguard.com^
+
+# --- AwarenessTech / Pearl Echo ---
+||awarenesstech.com^
+||awarete.ch^
+||pearlecho.com^
+
+# --- StaffCop (insider threat & surveillance) ---
+||staffcop.com^
+||cloud.staffcop.com^
+
+# --- CleverControl (remote surveillance) ---
+||clevercontrol.com^
+||dashboard.clevercontrol.com^
+
+# --- Kickidler (screen recording & monitoring) ---
+||kickidler.com^
+||cloud.kickidler.com^
+
+# =====================================
+# Corporate proxies & network monitors
+# (Optional — comment out if your job uses them)
+# =====================================
+
+# --- Netskope ---
+||netskope.com^
+||clientsvc.netskope.com^
+
+# --- Cisco Umbrella / OpenDNS Enterprise ---
+||opendns.com^
+||cisco-umbrella.com^
+||reports.umbrella.com^
+
+# --- Forcepoint / Websense ---
+||forcepoint.com^
+||websense.com^
+
+# --- Zscaler (enterprise proxy) ---
+||zscaler.com^
+||zscloud.net^
+||gateway.zscaler.net^
+
+# --- Palo Alto Prisma Access ---
+||paloaltonetworks.com^
+||prismaaccess.com^
+
+# ===============================
+# END OF LIST
+# ===============================
